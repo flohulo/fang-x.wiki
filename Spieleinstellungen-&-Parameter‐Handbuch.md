@@ -1,5 +1,3 @@
-# Spieleinstellungen & Parameter-Handbuch
-
 Dieses Handbuch erklärt alle Parameter der Spielvorbereitung in **Fang X** im Detail, inklusive Standardwerten, Empfehlungen und Taktiktipps für X und die Detektive.
 
 ---
